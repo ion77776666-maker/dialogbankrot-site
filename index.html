@@ -123,6 +123,15 @@
   .leadbox .txt b{color:#fff}
 
   .steps .tm{font-size:14px;font-weight:600;color:#A8944A}
+
+  .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:8px}
+  .case{background:#fff;border:1px solid #E2E8F2;border-radius:14px;padding:22px;box-shadow:0 4px 18px rgba(17,30,56,.06)}
+  .case .num{font-weight:800;color:var(--navy1);font-size:17.5px;margin-bottom:6px}
+  .case .meta{font-size:14px;color:var(--muted);margin-bottom:12px}
+  .case .res{display:inline-block;background:rgba(24,138,74,.12);color:#188A4A;font-weight:700;font-size:13px;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+  .case p{font-size:14.5px;color:var(--muted);margin:0}
+  .btn.outline{background:transparent;border:2px solid var(--navy1);color:var(--navy1)}
+  .btn.outline:hover{background:rgba(17,30,56,.06)}
 </style>
 </head>
 <body>
@@ -222,6 +231,43 @@
           <a class="btn ghost" href="https://vk.com/jurdialog" target="_blank">Написать в ВК</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="practice" style="background:#EEF2F7">
+  <div class="wrap">
+    <h2>Завершённые дела</h2>
+    <p class="sub">Процедуры завершены определением суда — обязательства перед кредиторами списаны. Каждый номер дела можно проверить в официальной Картотеке арбитражных дел.</p>
+    <div class="cases">
+      <div class="case">
+        <div class="num">Дело &#8470;A41-112803/2024</div>
+        <div class="meta">АС Московской области &#183; процедура 10 месяцев 13 дней</div>
+        <span class="res">&#10004; Долги списаны</span>
+        <p>Кредиторы: Сбербанк, коллекторское агентство. Дело завершено в октябре 2025 года.</p>
+      </div>
+      <div class="case">
+        <div class="num">Дело &#8470;A41-8429/2025</div>
+        <div class="meta">АС Московской области &#183; процедура 9 месяцев 25 дней</div>
+        <span class="res">&#10004; Долги списаны</span>
+        <p>Кредиторы: Сбербанк, ОТП Банк. Дело завершено в декабре 2026 года.</p>
+      </div>
+      <div class="case">
+        <div class="num">Дело &#8470;A41-13645/2026</div>
+        <div class="meta">АС Московской области &#183; процедура 9 месяцев 20 дней</div>
+        <span class="res">&#10004; Долги списаны</span>
+        <p>Кредиторы: Сбербанк, специализированное финансовое общество, СРО управляющих. Завершено в декабре 2026 года.</p>
+      </div>
+      <div class="case">
+        <div class="num">Дело &#8470;A41-18288/2026</div>
+        <div class="meta">АС Московской области &#183; процедура 9 месяцев 4 дня</div>
+        <span class="res">&#10004; Долги списаны</span>
+        <p>Кредитор: СРО арбитражных управляющих. Дело завершено в ноябре 2026 года.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px">
+      <a class="btn outline" href="https://kad.arbitr.ru" target="_blank" rel="noopener">Проверить дела в Картотеке арбитражных дел</a>
     </div>
   </div>
 </section>
